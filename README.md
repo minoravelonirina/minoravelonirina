@@ -1,7 +1,7 @@
 <h1 align="center">Salut, je suis Minosoa 👋</h1>
 
 <p align="center">
-  Développeuse Fullstack en fin d'études — passionnée par la conception et le déploiement d'applications web performantes.
+  Développeuse Fullstack junior — passionnée par la conception et le déploiement d'applications web performantes.
 </p>
 
 <p align="center">
